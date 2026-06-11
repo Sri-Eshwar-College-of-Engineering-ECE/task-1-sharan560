@@ -1,0 +1,5 @@
+PID before Fork() is 5000 since it is called from the Parent id 
+
+Once it is Called it calls the fork() this creates a child process and prints 5001 and it prints the parent process  id which is 5000
+
+And then it prints parent id's parent id : 5000 and childs id :5001
